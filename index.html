@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+    <script>
+  const PASS = "your-password"; // kuri
+  let input = prompt("合言葉を入力してください");
+  if(input !== PASS) {
+    alert("アクセス権がありません");
+    document.body.innerHTML = "<h1>閲覧制限中</h1>";
+    window.stop();
+  }
+</script>
     <meta charset="UTF-8">
     <title>PHOENIX-DUAL: Orkan & S&P500 Hybrid Terminal</title>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
